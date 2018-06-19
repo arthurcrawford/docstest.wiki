@@ -1,3 +1,3 @@
 Welcome to the docstest wiki!
 
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+[[https://github.com/arthurcrawford/docstest/blob/master/img/Map1.svg|alt=octocat]]
